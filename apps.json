@@ -1,0 +1,40 @@
+{
+  "apps": [
+    {
+      "id": "antivirus",
+      "name": "Antivirus Cleaner",
+      "tagline": {
+        "en": "Checks apps and files for viruses",
+        "ru": "Проверяет приложения и файлы на вирусы",
+        "uk": "Перевіряє застосунки й файли на віруси"
+      },
+      "icon": "icons/antivirus.png",
+      "android": "https://play.google.com/store/apps/details?id=com.magic.apps.antivirus.cleaner",
+      "ios": ""
+    },
+    {
+      "id": "2048",
+      "name": "2048 Merge Puzzle",
+      "tagline": {
+        "en": "The classic number puzzle, four ways to play",
+        "ru": "Классическая головоломка, четыре режима игры",
+        "uk": "Класична головоломка, чотири режими гри"
+      },
+      "icon": "icons/2048.png",
+      "android": "https://play.google.com/store/apps/details?id=com.magic.apps.game2048",
+      "ios": ""
+    },
+    {
+      "id": "package-info",
+      "name": "Package info viewer",
+      "tagline": {
+        "en": "Details of every app on your phone",
+        "ru": "Подробности о каждом приложении на телефоне",
+        "uk": "Подробиці про кожен застосунок на телефоні"
+      },
+      "icon": "icons/package-info.png",
+      "android": "https://play.google.com/store/apps/details?id=com.magic.apps.pack.viewer",
+      "ios": ""
+    }
+  ]
+}
